@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:12:59.423609Z",
+  "updated_at": "2026-12-02T09:50:38.394942Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -47,11 +47,11 @@
           "description": "free"
         },
         {
-          "id": "particle-ai/particle-1:free",
+          "id": "recursive/flint-v1.0:free",
           "description": "free"
         },
         {
-          "id": "recursive/flint-v1.0:free",
+          "id": "scaledown/toolcall:free",
           "description": "free"
         },
         {
@@ -72,6 +72,10 @@
         },
         {
           "id": "aion-labs/aion-3.5-mini",
+          "description": ""
+        },
+        {
+          "id": "amazon/ergo-1.0",
           "description": ""
         },
         {
@@ -331,15 +335,7 @@
           "description": ""
         },
         {
-          "id": "google/gemini-2.5-flash",
-          "description": ""
-        },
-        {
           "id": "google/gemini-2.5-flash-lite",
-          "description": ""
-        },
-        {
-          "id": "google/gemini-2.5-pro",
           "description": ""
         },
         {
@@ -492,10 +488,6 @@
         },
         {
           "id": "inclusionai/ling-3.2-air",
-          "description": ""
-        },
-        {
-          "id": "inclusionai/ling-3.2-flash",
           "description": ""
         },
         {
@@ -751,10 +743,6 @@
           "description": ""
         },
         {
-          "id": "openai/gpt-4-turbo:batch",
-          "description": ""
-        },
-        {
           "id": "openai/gpt-4.1",
           "description": ""
         },
@@ -768,10 +756,6 @@
         },
         {
           "id": "openai/gpt-4.1-nano",
-          "description": ""
-        },
-        {
-          "id": "openai/gpt-4.1-nano:batch",
           "description": ""
         },
         {
@@ -1135,19 +1119,11 @@
           "description": ""
         },
         {
-          "id": "openai/o3-mini:batch",
-          "description": ""
-        },
-        {
           "id": "openai/o3-pro",
           "description": ""
         },
         {
           "id": "openai/o3:batch",
-          "description": ""
-        },
-        {
-          "id": "openai/o4-mini:batch",
           "description": ""
         },
         {
@@ -1564,6 +1540,10 @@
         },
         {
           "id": "z-ai/glm-5.3:batch",
+          "description": ""
+        },
+        {
+          "id": "z-ai/glm-5.4",
           "description": ""
         },
         {
