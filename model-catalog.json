@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T09:50:38.394942Z",
+  "updated_at": "2026-12-03T14:12:48.781078Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -47,11 +47,19 @@
           "description": "free"
         },
         {
-          "id": "recursive/flint-v1.0:free",
+          "id": "particle-ai/particle-1:free",
+          "description": "free"
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
           "description": "free"
         },
         {
           "id": "scaledown/toolcall:free",
+          "description": "free"
+        },
+        {
+          "id": "~recursive/flint-latest:free",
           "description": "free"
         },
         {
@@ -320,6 +328,10 @@
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1017:batch",
+          "description": ""
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
           "description": ""
         },
         {
@@ -672,10 +684,6 @@
         },
         {
           "id": "mistralai/voxtral-small-24b-2507",
-          "description": ""
-        },
-        {
-          "id": "moonshotai/kimi-k2-0905",
           "description": ""
         },
         {
@@ -1363,10 +1371,6 @@
           "description": ""
         },
         {
-          "id": "stepfun/step-5-preview",
-          "description": ""
-        },
-        {
           "id": "tencent/hy3",
           "description": ""
         },
@@ -1408,10 +1412,6 @@
         },
         {
           "id": "upstage/solar-mini-4-5",
-          "description": ""
-        },
-        {
-          "id": "upstage/solar-mini4",
           "description": ""
         },
         {
@@ -1527,6 +1527,10 @@
           "description": ""
         },
         {
+          "id": "z-ai/glm-5.3-flash:tee",
+          "description": ""
+        },
+        {
           "id": "z-ai/glm-5.3-flashx",
           "description": ""
         },
@@ -1568,6 +1572,10 @@
         },
         {
           "id": "~deepseek/deepseek-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest:tee",
           "description": ""
         },
         {
@@ -1632,6 +1640,10 @@
         },
         {
           "id": "~z-ai/glm-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~z-ai/glm-flash-latest:tee",
           "description": ""
         },
         {
