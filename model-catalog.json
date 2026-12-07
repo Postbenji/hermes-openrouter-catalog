@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T05:26:19.800987Z",
+  "updated_at": "2026-12-07T17:58:26.175881Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -516,6 +516,10 @@
         },
         {
           "id": "inclusionai/ling-3.2-air",
+          "description": ""
+        },
+        {
+          "id": "inclusionai/ling-3.2-flash",
           "description": ""
         },
         {
