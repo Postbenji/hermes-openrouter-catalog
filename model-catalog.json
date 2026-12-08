@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T17:58:26.175881Z",
+  "updated_at": "2026-12-08T05:59:08.099166Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -96,10 +96,6 @@
         },
         {
           "id": "amazon/nova-micro-v1",
-          "description": ""
-        },
-        {
-          "id": "amazon/nova-premier-v1",
           "description": ""
         },
         {
@@ -483,6 +479,10 @@
           "description": ""
         },
         {
+          "id": "google/gemini-nano-banana-2.1:batch",
+          "description": ""
+        },
+        {
           "id": "google/gemma-3-12b-it",
           "description": ""
         },
@@ -492,6 +492,10 @@
         },
         {
           "id": "google/gemma-4-26b-a4b-it",
+          "description": ""
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:tee",
           "description": ""
         },
         {
@@ -1323,6 +1327,10 @@
           "description": ""
         },
         {
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "description": ""
+        },
+        {
           "id": "qwen/qwen4-max",
           "description": ""
         },
@@ -1388,6 +1396,10 @@
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
+          "description": ""
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini:tee",
           "description": ""
         },
         {
@@ -1507,7 +1519,15 @@
           "description": ""
         },
         {
+          "id": "z-ai/glm-5.1:tee",
+          "description": ""
+        },
+        {
           "id": "z-ai/glm-5.2",
+          "description": ""
+        },
+        {
+          "id": "z-ai/glm-5.2:tee",
           "description": ""
         },
         {
