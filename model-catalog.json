@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T03:05:50.670950Z",
+  "updated_at": "2026-12-09T19:45:15.760740Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1408,10 +1408,6 @@
         },
         {
           "id": "tencent/hy4-flash",
-          "description": ""
-        },
-        {
-          "id": "tencent/hy4-preview",
           "description": ""
         },
         {
