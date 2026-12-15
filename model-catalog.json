@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T23:59:35.092498Z",
+  "updated_at": "2026-12-15T19:00:14.565683Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -48,6 +48,10 @@
         },
         {
           "id": "recursive/flint-v1.1:free",
+          "description": "free"
+        },
+        {
+          "id": "scaledown/toolcall-fast:free",
           "description": "free"
         },
         {
@@ -528,10 +532,6 @@
         },
         {
           "id": "inclusionai/ling-3.0-flash",
-          "description": ""
-        },
-        {
-          "id": "inclusionai/ling-3.0-flash-vl",
           "description": ""
         },
         {
