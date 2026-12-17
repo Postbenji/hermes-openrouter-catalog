@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:00:18.781487Z",
+  "updated_at": "2026-12-17T12:08:44.178804Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1312,10 +1312,6 @@
         },
         {
           "id": "qwen/qwen3.8-flash",
-          "description": ""
-        },
-        {
-          "id": "qwen/qwen3.8-flash-next",
           "description": ""
         },
         {
