@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:48:41.126294Z",
+  "updated_at": "2026-12-18T17:09:58.285609Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -488,6 +488,10 @@
         },
         {
           "id": "google/gemini-4-neon:batch",
+          "description": ""
+        },
+        {
+          "id": "google/gemini-helium",
           "description": ""
         },
         {
@@ -1608,6 +1612,10 @@
         },
         {
           "id": "~google/gemini-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~google/gemini-helium-latest",
           "description": ""
         },
         {
