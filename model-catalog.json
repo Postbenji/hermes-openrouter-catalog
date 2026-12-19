@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:17:16.372897Z",
+  "updated_at": "2026-12-19T11:16:07.878338Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -40,6 +40,10 @@
         },
         {
           "id": "openrouter/free",
+          "description": "free"
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
           "description": "free"
         },
         {
@@ -1183,6 +1187,10 @@
           "description": ""
         },
         {
+          "id": "prime-intellect/intellect-4",
+          "description": ""
+        },
+        {
           "id": "prism-ml/ternary-bonsai-2-27b",
           "description": ""
         },
@@ -1360,6 +1368,10 @@
         },
         {
           "id": "qwen/qwen4-35b-a3b",
+          "description": ""
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b:batch",
           "description": ""
         },
         {
