@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:59:21.101659Z",
+  "updated_at": "2026-12-24T22:22:04.064156Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1480,10 +1480,6 @@
         },
         {
           "id": "thinkingmachines/inkling-2-small:tee",
-          "description": ""
-        },
-        {
-          "id": "thinkingmachines/inkling-small",
           "description": ""
         },
         {
