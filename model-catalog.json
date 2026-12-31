@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:42:24.066087Z",
+  "updated_at": "2026-12-31T22:58:57.438870Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1636,6 +1636,10 @@
         },
         {
           "id": "z-ai/glm-5.4",
+          "description": ""
+        },
+        {
+          "id": "z-ai/glm-5.4:tee",
           "description": ""
         },
         {
